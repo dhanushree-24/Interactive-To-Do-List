@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="avatarGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+    <linearGradient id="skinGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fed7aa" />
+      <stop offset="100%" stop-color="#fdba74" />
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="58" fill="url(#avatarGrad)" stroke="#ffffff" stroke-width="3"/>
+  <!-- Hair back -->
+  <path d="M35 50 Q30 80 40 92 Q60 98 80 92 Q90 80 85 50 Z" fill="#1e293b"/>
+  <!-- Body/Shoulders -->
+  <path d="M26 108 C32 88 45 84 60 84 C75 84 88 88 94 108 Z" fill="#3b82f6"/>
+  <!-- Shirt collar -->
+  <path d="M52 84 L60 94 L68 84 Z" fill="#e2e8f0"/>
+  <!-- Neck -->
+  <rect x="54" y="68" width="12" height="18" fill="url(#skinGrad)" rx="3"/>
+  <!-- Head -->
+  <ellipse cx="60" cy="54" rx="19" ry="22" fill="url(#skinGrad)"/>
+  <!-- Hair top & sides -->
+  <path d="M41 48 C41 33 50 25 60 25 C70 25 79 33 79 48 C74 42 66 40 60 42 C54 40 46 42 41 48 Z" fill="#1e293b"/>
+  <!-- Eyes -->
+  <circle cx="53" cy="53" r="2.2" fill="#0f172a"/>
+  <circle cx="67" cy="53" r="2.2" fill="#0f172a"/>
+  <!-- Eyebrows -->
+  <path d="M50 49 Q53 47 56 49" stroke="#1e293b" stroke-width="1.2" stroke-linecap="round" fill="none"/>
+  <path d="M64 49 Q67 47 70 49" stroke="#1e293b" stroke-width="1.2" stroke-linecap="round" fill="none"/>
+  <!-- Smile -->
+  <path d="M54 62 Q60 67 66 62" stroke="#ea580c" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+  <!-- Glasses -->
+  <rect x="47" y="49" width="11" height="8" rx="2" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+  <rect x="62" y="49" width="11" height="8" rx="2" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+  <line x1="58" y1="53" x2="62" y2="53" stroke="#0f172a" stroke-width="1.5"/>
+</svg>
