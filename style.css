@@ -515,14 +515,30 @@ main {
   flex: 1;
 }
 
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: auto;
+}
+
 .skill-pill {
-  align-self: flex-start;
   font-size: 0.75rem;
   font-weight: 600;
   color: var(--brand);
   background-color: #eff6ff;
+  border: 1px solid #dbeafe;
   padding: 0.25rem 0.625rem;
   border-radius: var(--radius-sm);
+  display: inline-flex;
+  align-items: center;
+  transition: all var(--transition-fast);
+}
+
+.skill-pill:hover {
+  background-color: #dbeafe;
+  border-color: #93c5fd;
+  color: var(--brand-hover);
 }
 
 /* --------------------------------------------------------------------------

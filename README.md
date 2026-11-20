@@ -8,6 +8,7 @@ A responsive, high-performance developer portfolio built with semantic HTML5 and
 ## 🚀 Live Demo & Repository
 - **GitHub Repository**: [https://github.com/dhanushree-dev/personal-portfolio](https://github.com)
 - **Live GitHub Pages URL**: `https://dhanushree-dev.github.io/personal-portfolio`
+- **Contact Email**: `dhanushree.s.in@gmail.com`
 
 ---
 
