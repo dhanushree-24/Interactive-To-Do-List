@@ -24,9 +24,9 @@ developer-portfolio/
 └── images/                  # Clean, lightweight vector graphics and assets
     ├── favicon.svg          # Portfolio browser tab icon
     ├── profile-avatar.svg   # Professional developer portrait illustration
-    ├── project-cloudtask.svg# CloudTask Kanban board project preview
-    ├── project-devpulse.svg # DevPulse technical blog project preview
-    └── project-shopease.svg # ShopEase e-commerce store project preview
+    ├── project-glambook.svg # Glam Book beauty & salon appointment platform preview
+    ├── project-flightbooking.svg # Flight Seat Booking cabin layout & boarding pass preview
+    └── project-bmicalculator.svg # Smart BMI Calculator health gauge & insight preview
 ```
 
 ---

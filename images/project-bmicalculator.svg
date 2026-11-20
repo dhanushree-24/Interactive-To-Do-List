@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgBmi" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#064e3b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="emeraldGauge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34d399" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+    <filter id="bmiSh" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="600" height="340" fill="url(#bgBmi)" rx="12"/>
+
+  <!-- Top App Navigation -->
+  <rect x="25" y="20" width="550" height="42" rx="8" fill="#042f2e" stroke="#0d9488" stroke-width="1"/>
+  <circle cx="45" cy="41" r="5" fill="#f43f5e"/>
+  <circle cx="62" cy="41" r="5" fill="#fbbf24"/>
+  <circle cx="79" cy="41" r="5" fill="#10b981"/>
+  <text x="105" y="46" fill="#ccfbf1" font-family="sans-serif" font-size="13" font-weight="bold">Smart BMI Calculator &amp; Health Insights</text>
+  <rect x="475" y="31" width="85" height="20" rx="10" fill="#10b981"/>
+  <text x="488" y="45" fill="#ffffff" font-family="sans-serif" font-size="10" font-weight="bold">HEALTH UTILITY</text>
+
+  <!-- Left: Inputs Card -->
+  <g filter="url(#bmiSh)">
+    <rect x="35" y="75" width="245" height="235" rx="8" fill="#0f172a" stroke="#134e4a" stroke-width="1"/>
+    <text x="50" y="102" fill="#34d399" font-family="sans-serif" font-size="12" font-weight="bold">ENTER MEASUREMENTS</text>
+    
+    <!-- Height Input -->
+    <text x="50" y="130" fill="#94a3b8" font-family="sans-serif" font-size="10">HEIGHT (CM)</text>
+    <rect x="50" y="138" width="215" height="38" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+    <text x="65" y="162" fill="#ffffff" font-family="sans-serif" font-size="14" font-weight="bold">165</text>
+    <text x="235" y="162" fill="#64748b" font-family="sans-serif" font-size="11">cm</text>
+
+    <!-- Weight Input -->
+    <text x="50" y="196" fill="#94a3b8" font-family="sans-serif" font-size="10">WEIGHT (KG)</text>
+    <rect x="50" y="204" width="215" height="38" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+    <text x="65" y="228" fill="#ffffff" font-family="sans-serif" font-size="14" font-weight="bold">58.0</text>
+    <text x="235" y="228" fill="#64748b" font-family="sans-serif" font-size="11">kg</text>
+
+    <!-- Calculate Button -->
+    <rect x="50" y="256" width="215" height="38" rx="6" fill="url(#emeraldGauge)"/>
+    <text x="108" y="280" fill="#ffffff" font-family="sans-serif" font-size="12" font-weight="bold">Calculate BMI</text>
+  </g>
+
+  <!-- Right: Result Gauge & Health Assessment -->
+  <g filter="url(#bmiSh)">
+    <rect x="295" y="75" width="270" height="235" rx="8" fill="#0f172a" stroke="#134e4a" stroke-width="1"/>
+    <text x="312" y="102" fill="#34d399" font-family="sans-serif" font-size="12" font-weight="bold">BODY MASS INDEX RESULT</text>
+
+    <!-- Score Big Card -->
+    <rect x="312" y="118" width="236" height="76" rx="8" fill="#042f2e" stroke="#10b981" stroke-width="1.2"/>
+    <text x="328" y="146" fill="#99f6e4" font-family="sans-serif" font-size="10" font-weight="bold">YOUR BMI SCORE</text>
+    <text x="328" y="178" fill="#ffffff" font-family="sans-serif" font-size="28" font-weight="bold">21.3</text>
+    <rect x="420" y="138" width="115" height="24" rx="12" fill="#059669"/>
+    <text x="432" y="154" fill="#ffffff" font-family="sans-serif" font-size="10" font-weight="bold">Normal Weight</text>
+
+    <!-- Spectrum Scale Bar -->
+    <text x="312" y="210" fill="#94a3b8" font-family="sans-serif" font-size="9" font-weight="bold">HEALTH SPECTRUM</text>
+    <g transform="translate(312, 218)">
+      <!-- Underweight -->
+      <rect x="0" y="0" width="55" height="10" rx="3" fill="#38bdf8"/>
+      <!-- Normal (Highlighted indicator) -->
+      <rect x="58" y="0" width="70" height="10" rx="3" fill="#10b981"/>
+      <!-- Overweight -->
+      <rect x="131" y="0" width="50" height="10" rx="3" fill="#fbbf24"/>
+      <!-- Obese -->
+      <rect x="184" y="0" width="52" height="10" rx="3" fill="#ef4444"/>
+      
+      <!-- Indicator Pointer for 21.3 -->
+      <polygon points="93,12 87,20 99,20" fill="#ffffff"/>
+    </g>
+
+    <text x="312" y="250" fill="#99f6e4" font-family="sans-serif" font-size="9">Under (&lt;18.5)</text>
+    <text x="370" y="250" fill="#34d399" font-family="sans-serif" font-size="9" font-weight="bold">Normal (18.5-24.9)</text>
+    <text x="480" y="250" fill="#f87171" font-family="sans-serif" font-size="9">Obese (30+)</text>
+
+    <rect x="312" y="265" width="236" height="32" rx="6" fill="#1e293b"/>
+    <text x="322" y="285" fill="#cbd5e1" font-family="sans-serif" font-size="10">Ideal weight for 165 cm: <tspan fill="#34d399" font-weight="bold">50.5 – 68 kg</tspan></text>
+  </g>
+</svg>

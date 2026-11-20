@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgFlight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#022c43" />
+      <stop offset="100%" stop-color="#051923" />
+    </linearGradient>
+    <linearGradient id="flightBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00a8e8" />
+      <stop offset="100%" stop-color="#007ea7" />
+    </linearGradient>
+    <filter id="flightSh" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="600" height="340" fill="url(#bgFlight)" rx="12"/>
+
+  <!-- Top App Navigation -->
+  <rect x="25" y="20" width="550" height="42" rx="8" fill="#003459" stroke="#007ea7" stroke-width="1"/>
+  <circle cx="45" cy="41" r="5" fill="#f43f5e"/>
+  <circle cx="62" cy="41" r="5" fill="#fbbf24"/>
+  <circle cx="79" cy="41" r="5" fill="#10b981"/>
+  <!-- Flight Route Header -->
+  <text x="105" y="46" fill="#ffffff" font-family="sans-serif" font-size="13" font-weight="bold">BLR  ✈  BOM  |  Flight IC-402 (Boeing 737)</text>
+  <rect x="470" y="31" width="90" height="20" rx="10" fill="#00a8e8"/>
+  <text x="484" y="45" fill="#00171f" font-family="sans-serif" font-size="10" font-weight="bold">ECONOMY</text>
+
+  <!-- Seat Map Container (Left) -->
+  <g filter="url(#flightSh)">
+    <rect x="35" y="75" width="310" height="240" rx="8" fill="#00171f" stroke="#007ea7" stroke-width="1"/>
+    
+    <!-- Fuselage Header & Legend -->
+    <text x="50" y="96" fill="#00a8e8" font-family="sans-serif" font-size="11" font-weight="bold">SELECT YOUR SEAT</text>
+    
+    <!-- Legend items -->
+    <rect x="180" y="87" width="10" height="10" rx="2" fill="#1f3a52"/>
+    <text x="195" y="96" fill="#94a3b8" font-family="sans-serif" font-size="9">Free</text>
+    <rect x="225" y="87" width="10" height="10" rx="2" fill="#e63946"/>
+    <text x="240" y="96" fill="#94a3b8" font-family="sans-serif" font-size="9">Taken</text>
+    <rect x="275" y="87" width="10" height="10" rx="2" fill="#00a8e8"/>
+    <text x="290" y="96" fill="#00a8e8" font-family="sans-serif" font-size="9">Selected</text>
+
+    <!-- Column labels -->
+    <text x="65" y="118" fill="#64748b" font-family="sans-serif" font-size="10" font-weight="bold">A</text>
+    <text x="100" y="118" fill="#64748b" font-family="sans-serif" font-size="10" font-weight="bold">B</text>
+    <text x="135" y="118" fill="#64748b" font-family="sans-serif" font-size="10" font-weight="bold">C</text>
+    <text x="180" y="118" fill="#475569" font-family="sans-serif" font-size="9">AISLE</text>
+    <text x="225" y="118" fill="#64748b" font-family="sans-serif" font-size="10" font-weight="bold">D</text>
+    <text x="260" y="118" fill="#64748b" font-family="sans-serif" font-size="10" font-weight="bold">E</text>
+    <text x="295" y="118" fill="#64748b" font-family="sans-serif" font-size="10" font-weight="bold">F</text>
+
+    <!-- Row 1 -->
+    <rect x="58" y="128" width="24" height="24" rx="4" fill="#e63946"/>
+    <rect x="93" y="128" width="24" height="24" rx="4" fill="#1f3a52"/>
+    <rect x="128" y="128" width="24" height="24" rx="4" fill="#e63946"/>
+    <text x="188" y="144" fill="#64748b" font-family="sans-serif" font-size="10">1</text>
+    <rect x="218" y="128" width="24" height="24" rx="4" fill="#1f3a52"/>
+    <rect x="253" y="128" width="24" height="24" rx="4" fill="#1f3a52"/>
+    <rect x="288" y="128" width="24" height="24" rx="4" fill="#e63946"/>
+
+    <!-- Row 2 -->
+    <rect x="58" y="160" width="24" height="24" rx="4" fill="#1f3a52"/>
+    <rect x="93" y="160" width="24" height="24" rx="4" fill="#e63946"/>
+    <rect x="128" y="160" width="24" height="24" rx="4" fill="#1f3a52"/>
+    <text x="188" y="176" fill="#64748b" font-family="sans-serif" font-size="10">2</text>
+    <rect x="218" y="160" width="24" height="24" rx="4" fill="#e63946"/>
+    <rect x="253" y="160" width="24" height="24" rx="4" fill="#1f3a52"/>
+    <rect x="288" y="160" width="24" height="24" rx="4" fill="#1f3a52"/>
+
+    <!-- Row 3 (User selected 3B) -->
+    <rect x="58" y="192" width="24" height="24" rx="4" fill="#1f3a52"/>
+    <!-- SELECTED SEAT 3B -->
+    <rect x="93" y="192" width="24" height="24" rx="4" fill="#00a8e8" stroke="#ffffff" stroke-width="1.5"/>
+    <text x="98" y="208" fill="#00171f" font-family="sans-serif" font-size="10" font-weight="bold">3B</text>
+    <rect x="128" y="192" width="24" height="24" rx="4" fill="#1f3a52"/>
+    <text x="188" y="208" fill="#64748b" font-family="sans-serif" font-size="10">3</text>
+    <rect x="218" y="192" width="24" height="24" rx="4" fill="#1f3a52"/>
+    <rect x="253" y="192" width="24" height="24" rx="4" fill="#e63946"/>
+    <rect x="288" y="192" width="24" height="24" rx="4" fill="#1f3a52"/>
+
+    <!-- Row 4 -->
+    <rect x="58" y="224" width="24" height="24" rx="4" fill="#e63946"/>
+    <rect x="93" y="224" width="24" height="24" rx="4" fill="#1f3a52"/>
+    <rect x="128" y="224" width="24" height="24" rx="4" fill="#1f3a52"/>
+    <text x="188" y="240" fill="#64748b" font-family="sans-serif" font-size="10">4</text>
+    <rect x="218" y="224" width="24" height="24" rx="4" fill="#1f3a52"/>
+    <rect x="253" y="224" width="24" height="24" rx="4" fill="#1f3a52"/>
+    <rect x="288" y="224" width="24" height="24" rx="4" fill="#e63946"/>
+
+    <!-- Row 5 -->
+    <rect x="58" y="256" width="24" height="24" rx="4" fill="#1f3a52"/>
+    <rect x="93" y="256" width="24" height="24" rx="4" fill="#1f3a52"/>
+    <rect x="128" y="256" width="24" height="24" rx="4" fill="#e63946"/>
+    <text x="188" y="272" fill="#64748b" font-family="sans-serif" font-size="10">5</text>
+    <rect x="218" y="256" width="24" height="24" rx="4" fill="#1f3a52"/>
+    <rect x="253" y="256" width="24" height="24" rx="4" fill="#e63946"/>
+    <rect x="288" y="256" width="24" height="24" rx="4" fill="#1f3a52"/>
+  </g>
+
+  <!-- Boarding Pass Preview (Right) -->
+  <g filter="url(#flightSh)">
+    <rect x="360" y="75" width="205" height="240" rx="8" fill="#003459" stroke="#007ea7" stroke-width="1"/>
+    <rect x="360" y="75" width="205" height="34" rx="8" fill="#00a8e8"/>
+    <text x="375" y="97" fill="#00171f" font-family="sans-serif" font-size="12" font-weight="bold">BOARDING PASS</text>
+    
+    <text x="375" y="130" fill="#94a3b8" font-family="sans-serif" font-size="9">PASSENGER</text>
+    <text x="375" y="146" fill="#ffffff" font-family="sans-serif" font-size="12" font-weight="bold">Dhanushree S</text>
+
+    <text x="375" y="170" fill="#94a3b8" font-family="sans-serif" font-size="9">SEAT</text>
+    <text x="375" y="190" fill="#00a8e8" font-family="sans-serif" font-size="18" font-weight="bold">3B</text>
+
+    <text x="440" y="170" fill="#94a3b8" font-family="sans-serif" font-size="9">GATE</text>
+    <text x="440" y="190" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="bold">A-04</text>
+
+    <text x="495" y="170" fill="#94a3b8" font-family="sans-serif" font-size="9">ZONE</text>
+    <text x="495" y="190" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="bold">2</text>
+
+    <line x1="375" y1="206" x2="550" y2="206" stroke="#007ea7" stroke-width="1" stroke-dasharray="4"/>
+
+    <text x="375" y="226" fill="#94a3b8" font-family="sans-serif" font-size="9">TOTAL FARE</text>
+    <text x="375" y="246" fill="#10b981" font-family="sans-serif" font-size="16" font-weight="bold">₹3,450</text>
+
+    <!-- Action button -->
+    <rect x="375" y="262" width="175" height="36" rx="6" fill="#00a8e8"/>
+    <text x="408" y="285" fill="#00171f" font-family="sans-serif" font-size="11" font-weight="bold">Confirm &amp; Pay</text>
+  </g>
+</svg>

@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGlam" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4c0519" />
+      <stop offset="100%" stop-color="#1e1b4b" />
+    </linearGradient>
+    <linearGradient id="roseAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f43f5e" />
+      <stop offset="100%" stop-color="#ec4899" />
+    </linearGradient>
+    <filter id="glamShadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="600" height="340" fill="url(#bgGlam)" rx="12"/>
+
+  <!-- Browser/App Header -->
+  <rect x="25" y="20" width="550" height="42" rx="8" fill="#1f1124" stroke="#831843" stroke-width="1"/>
+  <circle cx="45" cy="41" r="5" fill="#f43f5e"/>
+  <circle cx="62" cy="41" r="5" fill="#fbbf24"/>
+  <circle cx="79" cy="41" r="5" fill="#10b981"/>
+  <!-- App Title -->
+  <text x="105" y="46" fill="#fbcfe8" font-family="sans-serif" font-size="13" font-weight="bold">Glam Book – Salon &amp; Beauty Booking</text>
+  <rect x="460" y="31" width="95" height="20" rx="10" fill="url(#roseAccent)"/>
+  <text x="478" y="45" fill="#ffffff" font-family="sans-serif" font-size="10" font-weight="bold">BOOK NOW</text>
+
+  <!-- Left Panel: Service Selection -->
+  <g filter="url(#glamShadow)">
+    <rect x="35" y="75" width="230" height="235" rx="8" fill="#1a1122" stroke="#831843" stroke-width="1"/>
+    <text x="50" y="100" fill="#f43f5e" font-family="sans-serif" font-size="12" font-weight="bold">SELECT SERVICE</text>
+    
+    <!-- Service Item 1 (Selected) -->
+    <rect x="48" y="112" width="204" height="42" rx="6" fill="#4c0519" stroke="#f43f5e" stroke-width="1.2"/>
+    <circle cx="68" cy="133" r="10" fill="#f43f5e"/>
+    <text x="64" y="137" fill="#fff" font-family="sans-serif" font-size="11">✂</text>
+    <text x="86" y="128" fill="#fff" font-family="sans-serif" font-size="11" font-weight="bold">Hair Styling &amp; Cut</text>
+    <text x="86" y="143" fill="#fda4af" font-family="sans-serif" font-size="9">45 mins • $45</text>
+    <circle cx="236" cy="133" r="5" fill="#f43f5e"/>
+
+    <!-- Service Item 2 -->
+    <rect x="48" y="162" width="204" height="42" rx="6" fill="#26162d" stroke="#4c1d4a" stroke-width="1"/>
+    <circle cx="68" cy="183" r="10" fill="#831843"/>
+    <text x="63" y="187" fill="#fbcfe8" font-family="sans-serif" font-size="11">✨</text>
+    <text x="86" y="178" fill="#f1f5f9" font-family="sans-serif" font-size="11" font-weight="600">Bridal &amp; Event Glow</text>
+    <text x="86" y="193" fill="#94a3b8" font-family="sans-serif" font-size="9">60 mins • $75</text>
+
+    <!-- Service Item 3 -->
+    <rect x="48" y="212" width="204" height="42" rx="6" fill="#26162d" stroke="#4c1d4a" stroke-width="1"/>
+    <circle cx="68" cy="233" r="10" fill="#831843"/>
+    <text x="64" y="237" fill="#fbcfe8" font-family="sans-serif" font-size="11">💅</text>
+    <text x="86" y="228" fill="#f1f5f9" font-family="sans-serif" font-size="11" font-weight="600">Deluxe Manicure</text>
+    <text x="86" y="243" fill="#94a3b8" font-family="sans-serif" font-size="9">30 mins • $35</text>
+    
+    <rect x="48" y="268" width="204" height="26" rx="4" fill="url(#roseAccent)"/>
+    <text x="105" y="285" fill="#fff" font-family="sans-serif" font-size="11" font-weight="bold">Next: Pick Date</text>
+  </g>
+
+  <!-- Right Panel: Calendar & Time Slots -->
+  <g filter="url(#glamShadow)">
+    <rect x="280" y="75" width="285" height="235" rx="8" fill="#1a1122" stroke="#831843" stroke-width="1"/>
+    <text x="295" y="100" fill="#f43f5e" font-family="sans-serif" font-size="12" font-weight="bold">AVAILABLE TIME SLOTS</text>
+    
+    <!-- Mini Calendar row -->
+    <rect x="295" y="112" width="48" height="42" rx="6" fill="#26162d"/>
+    <text x="306" y="128" fill="#94a3b8" font-family="sans-serif" font-size="9">MON</text>
+    <text x="312" y="145" fill="#f1f5f9" font-family="sans-serif" font-size="13" font-weight="bold">18</text>
+
+    <rect x="349" y="112" width="48" height="42" rx="6" fill="#4c0519" stroke="#f43f5e" stroke-width="1.5"/>
+    <text x="360" y="128" fill="#fbcfe8" font-family="sans-serif" font-size="9">TUE</text>
+    <text x="366" y="145" fill="#ffffff" font-family="sans-serif" font-size="13" font-weight="bold">19</text>
+
+    <rect x="403" y="112" width="48" height="42" rx="6" fill="#26162d"/>
+    <text x="414" y="128" fill="#94a3b8" font-family="sans-serif" font-size="9">WED</text>
+    <text x="419" y="145" fill="#f1f5f9" font-family="sans-serif" font-size="13" font-weight="bold">20</text>
+
+    <rect x="457" y="112" width="48" height="42" rx="6" fill="#26162d"/>
+    <text x="468" y="128" fill="#94a3b8" font-family="sans-serif" font-size="9">THU</text>
+    <text x="473" y="145" fill="#f1f5f9" font-family="sans-serif" font-size="13" font-weight="bold">21</text>
+
+    <rect x="511" y="112" width="44" height="42" rx="6" fill="#26162d"/>
+    <text x="520" y="128" fill="#94a3b8" font-family="sans-serif" font-size="9">FRI</text>
+    <text x="524" y="145" fill="#f1f5f9" font-family="sans-serif" font-size="13" font-weight="bold">22</text>
+
+    <!-- Slots grid -->
+    <rect x="295" y="168" width="78" height="30" rx="4" fill="#26162d" stroke="#4c1d4a" stroke-width="1"/>
+    <text x="312" y="187" fill="#cbd5e1" font-family="sans-serif" font-size="10">10:00 AM</text>
+
+    <rect x="383" y="168" width="78" height="30" rx="4" fill="url(#roseAccent)"/>
+    <text x="400" y="187" fill="#ffffff" font-family="sans-serif" font-size="10" font-weight="bold">11:30 AM</text>
+
+    <rect x="471" y="168" width="84" height="30" rx="4" fill="#26162d" stroke="#4c1d4a" stroke-width="1"/>
+    <text x="490" y="187" fill="#cbd5e1" font-family="sans-serif" font-size="10">02:00 PM</text>
+
+    <rect x="295" y="206" width="78" height="30" rx="4" fill="#26162d" stroke="#4c1d4a" stroke-width="1"/>
+    <text x="312" y="225" fill="#cbd5e1" font-family="sans-serif" font-size="10">03:30 PM</text>
+
+    <rect x="383" y="206" width="78" height="30" rx="4" fill="#26162d" stroke="#4c1d4a" stroke-width="1"/>
+    <text x="400" y="225" fill="#cbd5e1" font-family="sans-serif" font-size="10">05:00 PM</text>
+
+    <rect x="471" y="206" width="84" height="30" rx="4" fill="#26162d" stroke="#4c1d4a" stroke-width="1"/>
+    <text x="490" y="225" fill="#cbd5e1" font-family="sans-serif" font-size="10">06:30 PM</text>
+
+    <!-- Booking confirmation banner -->
+    <rect x="295" y="250" width="260" height="45" rx="6" fill="#380e22" stroke="#ec4899" stroke-width="1"/>
+    <text x="306" y="268" fill="#ffffff" font-family="sans-serif" font-size="10" font-weight="bold">Confirmed: Nov 19 @ 11:30 AM</text>
+    <text x="306" y="284" fill="#fbcfe8" font-family="sans-serif" font-size="9">Instant SMS &amp; Email Booking Notification</text>
+    <circle cx="538" cy="272" r="10" fill="#10b981"/>
+    <text x="534" y="276" fill="#fff" font-family="sans-serif" font-size="11" font-weight="bold">✓</text>
+  </g>
+</svg>
